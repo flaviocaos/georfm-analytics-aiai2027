@@ -1,0 +1,41 @@
+ibge,nome,rec,freq,valor,segmento
+1200401,Rio Branco,216,62,8418.7,Risco Moderado
+1302603,Manaus,349,22,467.7,Sem Casos
+1400100,Boa Vista,573,8,171.0,Sem Casos
+1501402,Belém,272,45,503.5,Controlado
+1600303,Macapá,90,98,3268.9,Alto Risco
+1716109,Paraíso do Tocantins,636,20,7982.8,Sem Casos
+1721000,Palmas,251,31,3320.9,Controlado
+2111300,São Luís,153,54,638.8,Risco Moderado
+2211001,Teresina,230,37,1108.8,Controlado
+2304400,Fortaleza,293,17,306.1,Controlado
+2408102,Natal,657,9,536.9,Sem Casos
+2611101,Petrolina,615,15,557.2,Sem Casos
+2611606,Recife,104,39,1061.7,Risco Moderado
+2704302,Maceió,146,21,693.8,Controlado
+2800308,Aracaju,552,25,735.3,Sem Casos
+2910800,Feira de Santana,223,48,3239.8,Controlado
+2927408,Salvador,251,50,988.1,Risco Moderado
+2933307,Vitória da Conquista,314,56,12503.8,Risco Moderado
+3106200,Belo Horizonte,321,56,16290.5,Risco Moderado
+3106705,Betim,321,55,19346.3,Alto Risco
+3136702,Juiz de Fora,223,59,5580.2,Risco Moderado
+3170206,Uberlândia,118,66,11824.8,Risco Moderado
+3304557,Rio de Janeiro,230,71,2741.4,Risco Moderado
+3509502,Campinas,104,68,19419.0,Surto Ativo
+3518800,Guarulhos,216,53,7330.7,Risco Moderado
+3543402,Ribeirão Preto,272,63,14819.4,Risco Moderado
+3548500,Santos,195,51,4512.2,Risco Moderado
+3550308,São Paulo,104,107,13129.0,Surto Ativo
+3554102,Taubaté,195,67,18028.7,Alto Risco
+4106902,Curitiba,237,85,3014.2,Risco Moderado
+4113700,Londrina,27,71,25556.6,Surto Ativo
+4125506,São José dos Pinhais,223,60,1025.8,Risco Moderado
+4205407,Florianópolis,209,128,18011.5,Surto Ativo
+4209102,Joinville,20,95,34777.5,Surto Ativo
+4305108,Caxias do Sul,244,19,67.0,Controlado
+4314902,Porto Alegre,20,108,7256.9,Alto Risco
+5002704,Campo Grande,622,18,1204.1,Sem Casos
+5103403,Cuiabá,321,23,477.4,Controlado
+5208707,Goiânia,230,40,5917.4,Controlado
+5300108,Brasília,244,53,11976.9,Risco Moderado

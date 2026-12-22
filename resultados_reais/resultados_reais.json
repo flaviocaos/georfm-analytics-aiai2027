@@ -1,0 +1,620 @@
+{
+ "n_municipios": 40,
+ "n_semanas": 157,
+ "semanas_zero_casos": 32,
+ "periodo": [
+  "2023-01-01",
+  "2025-12-28"
+ ],
+ "plataforma_linhas": 2073,
+ "A_n": 40,
+ "A_regra_counts": [
+  5,
+  4,
+  15,
+  9,
+  7
+ ],
+ "A_ARI_regra_km": 0.332,
+ "A_segmentos": {
+  "Surto Ativo": [
+   "Campinas",
+   "São Paulo",
+   "Londrina",
+   "Florianópolis",
+   "Joinville"
+  ],
+  "Alto Risco": [
+   "Macapá",
+   "Betim",
+   "Taubaté",
+   "Porto Alegre"
+  ],
+  "Risco Moderado": [
+   "Rio Branco",
+   "São Luís",
+   "Recife",
+   "Salvador",
+   "Vitória da Conquista",
+   "Belo Horizonte",
+   "Juiz de Fora",
+   "Uberlândia",
+   "Rio de Janeiro",
+   "Guarulhos",
+   "Ribeirão Preto",
+   "Santos",
+   "Curitiba",
+   "São José dos Pinhais",
+   "Brasília"
+  ],
+  "Controlado": [
+   "Belém",
+   "Palmas",
+   "Teresina",
+   "Fortaleza",
+   "Maceió",
+   "Feira de Santana",
+   "Caxias do Sul",
+   "Cuiabá",
+   "Goiânia"
+  ],
+  "Sem Casos": [
+   "Manaus",
+   "Boa Vista",
+   "Paraíso do Tocantins",
+   "Natal",
+   "Petrolina",
+   "Aracaju",
+   "Campo Grande"
+  ]
+ },
+ "A_tabela": [
+  {
+   "nome": "Joinville",
+   "rec": 20,
+   "freq": 95,
+   "valor": 34777.5,
+   "regra": 0
+  },
+  {
+   "nome": "Londrina",
+   "rec": 27,
+   "freq": 71,
+   "valor": 25556.6,
+   "regra": 0
+  },
+  {
+   "nome": "Campinas",
+   "rec": 104,
+   "freq": 68,
+   "valor": 19419.0,
+   "regra": 0
+  },
+  {
+   "nome": "Betim",
+   "rec": 321,
+   "freq": 55,
+   "valor": 19346.3,
+   "regra": 1
+  },
+  {
+   "nome": "Taubaté",
+   "rec": 195,
+   "freq": 67,
+   "valor": 18028.7,
+   "regra": 1
+  },
+  {
+   "nome": "Florianópolis",
+   "rec": 209,
+   "freq": 128,
+   "valor": 18011.5,
+   "regra": 0
+  },
+  {
+   "nome": "Belo Horizonte",
+   "rec": 321,
+   "freq": 56,
+   "valor": 16290.5,
+   "regra": 2
+  },
+  {
+   "nome": "Ribeirão Preto",
+   "rec": 272,
+   "freq": 63,
+   "valor": 14819.4,
+   "regra": 2
+  },
+  {
+   "nome": "São Paulo",
+   "rec": 104,
+   "freq": 107,
+   "valor": 13129.0,
+   "regra": 0
+  },
+  {
+   "nome": "Vitória da Conquista",
+   "rec": 314,
+   "freq": 56,
+   "valor": 12503.8,
+   "regra": 2
+  },
+  {
+   "nome": "Brasília",
+   "rec": 244,
+   "freq": 53,
+   "valor": 11976.9,
+   "regra": 2
+  },
+  {
+   "nome": "Uberlândia",
+   "rec": 118,
+   "freq": 66,
+   "valor": 11824.8,
+   "regra": 2
+  },
+  {
+   "nome": "Rio Branco",
+   "rec": 216,
+   "freq": 62,
+   "valor": 8418.7,
+   "regra": 2
+  },
+  {
+   "nome": "Paraíso do Tocantins",
+   "rec": 636,
+   "freq": 20,
+   "valor": 7982.8,
+   "regra": 4
+  },
+  {
+   "nome": "Guarulhos",
+   "rec": 216,
+   "freq": 53,
+   "valor": 7330.7,
+   "regra": 2
+  },
+  {
+   "nome": "Porto Alegre",
+   "rec": 20,
+   "freq": 108,
+   "valor": 7256.9,
+   "regra": 1
+  },
+  {
+   "nome": "Goiânia",
+   "rec": 230,
+   "freq": 40,
+   "valor": 5917.4,
+   "regra": 3
+  },
+  {
+   "nome": "Juiz de Fora",
+   "rec": 223,
+   "freq": 59,
+   "valor": 5580.2,
+   "regra": 2
+  },
+  {
+   "nome": "Santos",
+   "rec": 195,
+   "freq": 51,
+   "valor": 4512.2,
+   "regra": 2
+  },
+  {
+   "nome": "Palmas",
+   "rec": 251,
+   "freq": 31,
+   "valor": 3320.9,
+   "regra": 3
+  },
+  {
+   "nome": "Macapá",
+   "rec": 90,
+   "freq": 98,
+   "valor": 3268.9,
+   "regra": 1
+  },
+  {
+   "nome": "Feira de Santana",
+   "rec": 223,
+   "freq": 48,
+   "valor": 3239.8,
+   "regra": 3
+  },
+  {
+   "nome": "Curitiba",
+   "rec": 237,
+   "freq": 85,
+   "valor": 3014.2,
+   "regra": 2
+  },
+  {
+   "nome": "Rio de Janeiro",
+   "rec": 230,
+   "freq": 71,
+   "valor": 2741.4,
+   "regra": 2
+  },
+  {
+   "nome": "Campo Grande",
+   "rec": 622,
+   "freq": 18,
+   "valor": 1204.1,
+   "regra": 4
+  },
+  {
+   "nome": "Teresina",
+   "rec": 230,
+   "freq": 37,
+   "valor": 1108.8,
+   "regra": 3
+  },
+  {
+   "nome": "Recife",
+   "rec": 104,
+   "freq": 39,
+   "valor": 1061.7,
+   "regra": 2
+  },
+  {
+   "nome": "São José dos Pinhais",
+   "rec": 223,
+   "freq": 60,
+   "valor": 1025.8,
+   "regra": 2
+  },
+  {
+   "nome": "Salvador",
+   "rec": 251,
+   "freq": 50,
+   "valor": 988.1,
+   "regra": 2
+  },
+  {
+   "nome": "Aracaju",
+   "rec": 552,
+   "freq": 25,
+   "valor": 735.3,
+   "regra": 4
+  },
+  {
+   "nome": "Maceió",
+   "rec": 146,
+   "freq": 21,
+   "valor": 693.8,
+   "regra": 3
+  },
+  {
+   "nome": "São Luís",
+   "rec": 153,
+   "freq": 54,
+   "valor": 638.8,
+   "regra": 2
+  },
+  {
+   "nome": "Petrolina",
+   "rec": 615,
+   "freq": 15,
+   "valor": 557.2,
+   "regra": 4
+  },
+  {
+   "nome": "Natal",
+   "rec": 657,
+   "freq": 9,
+   "valor": 536.9,
+   "regra": 4
+  },
+  {
+   "nome": "Belém",
+   "rec": 272,
+   "freq": 45,
+   "valor": 503.5,
+   "regra": 3
+  },
+  {
+   "nome": "Cuiabá",
+   "rec": 321,
+   "freq": 23,
+   "valor": 477.4,
+   "regra": 3
+  },
+  {
+   "nome": "Manaus",
+   "rec": 349,
+   "freq": 22,
+   "valor": 467.7,
+   "regra": 4
+  },
+  {
+   "nome": "Fortaleza",
+   "rec": 293,
+   "freq": 17,
+   "valor": 306.1,
+   "regra": 3
+  },
+  {
+   "nome": "Boa Vista",
+   "rec": 573,
+   "freq": 8,
+   "valor": 171.0,
+   "regra": 4
+  },
+  {
+   "nome": "Caxias do Sul",
+   "rec": 244,
+   "freq": 19,
+   "valor": 67.0,
+   "regra": 3
+  }
+ ],
+ "B_n_unidades": 480,
+ "B_regra_counts": [
+  17,
+  95,
+  84,
+  40,
+  244
+ ],
+ "B_km_counts": [
+  237,
+  108,
+  60,
+  57,
+  18
+ ],
+ "B_ARI_regra_km": 0.855,
+ "B_pca_var": [
+  0.9069,
+  0.066,
+  0.0271
+ ],
+ "B_pca_load": [
+  [
+   0.764,
+   -0.637,
+   -0.101
+  ],
+  [
+   0.627,
+   0.697,
+   0.349
+  ],
+  [
+   -0.152,
+   -0.331,
+   0.931
+  ]
+ ],
+ "B_ARI_km_pc1": 0.809,
+ "B_ARI_km_valor": 0.231,
+ "B_spearman": [
+  [
+   1.0,
+   -0.936,
+   -0.572
+  ],
+  [
+   -0.936,
+   1.0,
+   0.639
+  ],
+  [
+   -0.572,
+   0.639,
+   1.0
+  ]
+ ],
+ "B_spearman_valor_regra": 0.628,
+ "B_top_terco_pct_valor": 87.5,
+ "B_gini": 0.727,
+ "B_conc_regra": [
+  {
+   "regra": 0,
+   "n": 17,
+   "v": 132742.5,
+   "pm": 3.5,
+   "pv": 37.2
+  },
+  {
+   "regra": 1,
+   "n": 95,
+   "v": 120142.2,
+   "pm": 19.8,
+   "pv": 33.7
+  },
+  {
+   "regra": 2,
+   "n": 84,
+   "v": 45625.9,
+   "pm": 17.5,
+   "pv": 12.8
+  },
+  {
+   "regra": 3,
+   "n": 40,
+   "v": 13437.0,
+   "pm": 8.3,
+   "pv": 3.8
+  },
+  {
+   "regra": 4,
+   "n": 244,
+   "v": 44710.7,
+   "pm": 50.8,
+   "pv": 12.5
+  }
+ ],
+ "B_metricas_k": {
+  "2": {
+   "inercia": 35.51,
+   "sil": 0.732,
+   "db": 0.402
+  },
+  "3": {
+   "inercia": 17.75,
+   "sil": 0.694,
+   "db": 0.673
+  },
+  "4": {
+   "inercia": 12.75,
+   "sil": 0.704,
+   "db": 0.689
+  },
+  "5": {
+   "inercia": 8.95,
+   "sil": 0.706,
+   "db": 0.649
+  },
+  "6": {
+   "inercia": 6.76,
+   "sil": 0.702,
+   "db": 0.605
+  },
+  "7": {
+   "inercia": 5.41,
+   "sil": 0.695,
+   "db": 0.643
+  },
+  "8": {
+   "inercia": 4.8,
+   "sil": 0.677,
+   "db": 0.711
+  }
+ },
+ "B_logo_regras": {
+  "Dummy (majoritária)": {
+   "acc": 0.508,
+   "f1": 0.135
+  },
+  "Reg. Logística": {
+   "acc": 0.89,
+   "f1": 0.694
+  },
+  "Árvore (prof.=3)": {
+   "acc": 0.94,
+   "f1": 0.885
+  },
+  "k-NN (k=3)": {
+   "acc": 0.992,
+   "f1": 0.987
+  },
+  "MLP (32,16)": {
+   "acc": 0.988,
+   "f1": 0.975
+  }
+ },
+ "C_n": {
+  "treino": 240,
+  "validacao": 80,
+  "teste": 120
+ },
+ "C_prev": {
+  "treino": 0.483,
+  "validacao": 0.5,
+  "teste": 0.2
+ },
+ "C_resultados": {
+  "Persistência (surto no trimestre atual)": {
+   "validacao": 0.7,
+   "teste": 0.717,
+   "acertos_teste": 86,
+   "f1_teste": 0.541
+  },
+  "Sazonal ingênuo (mesmo trimestre do ano anterior)": {
+   "validacao": 0.713,
+   "teste": 0.658,
+   "acertos_teste": 79,
+   "f1_teste": 0.481
+  },
+  "Classe majoritária": {
+   "validacao": 0.5,
+   "teste": 0.8,
+   "acertos_teste": 96,
+   "f1_teste": 0.0
+  },
+  "Reg. Logística (R,F,V)": {
+   "validacao": 0.713,
+   "teste": 0.808,
+   "acertos_teste": 97,
+   "f1_teste": 0.635
+  },
+  "Reg. Logística (+ estação)": {
+   "validacao": 0.762,
+   "teste": 0.817,
+   "acertos_teste": 98,
+   "f1_teste": 0.56
+  },
+  "Árvore (prof.=3, + estação)": {
+   "validacao": 0.7,
+   "teste": 0.883,
+   "acertos_teste": 106,
+   "f1_teste": 0.682
+  },
+  "MLP (R,F,V)": {
+   "validacao": 0.695,
+   "teste": 0.847,
+   "acertos_teste": 101.7,
+   "f1_teste": 0.666,
+   "sd": 0.009,
+   "hiper": [
+    [
+     16
+    ],
+    0.0001
+   ]
+  },
+  "MLP (+ estação)": {
+   "validacao": 0.775,
+   "teste": 0.835,
+   "acertos_teste": 100.2,
+   "f1_teste": 0.586,
+   "sd": 0.008,
+   "hiper": [
+    [
+     16
+    ],
+    0.0001
+   ]
+  }
+ },
+ "C_boot": {
+  "MLP(R,F,V) − majoritária": {
+   "dif": 0.042,
+   "ic95": [
+    -0.033,
+    0.108
+   ]
+  },
+  "Árvore(+estação) − majoritária": {
+   "dif": 0.083,
+   "ic95": [
+    0.017,
+    0.15
+   ]
+  },
+  "Árvore(+estação) − MLP(R,F,V)": {
+   "dif": 0.042,
+   "ic95": [
+    0.0,
+    0.092
+   ]
+  },
+  "MLP(R,F,V) − persistência": {
+   "dif": 0.125,
+   "ic95": [
+    0.067,
+    0.183
+   ]
+  },
+  "Árvore(+estação) − persistência": {
+   "dif": 0.167,
+   "ic95": [
+    0.108,
+    0.225
+   ]
+  }
+ }
+}

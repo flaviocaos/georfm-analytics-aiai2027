@@ -1,0 +1,895 @@
+{
+ "info": {
+  "semanas_por_municipio": {
+   "count": 40.0,
+   "mean": 522.0,
+   "std": 0.0,
+   "min": 522.0,
+   "25%": 522.0,
+   "50%": 522.0,
+   "75%": 522.0,
+   "max": 522.0
+  },
+  "periodo": [
+   "2016-01-03",
+   "2025-12-28"
+  ],
+  "municipios": 40
+ },
+ "n_pares": 1560,
+ "prev_por_ano": {
+  "2016": 0.233,
+  "2017": 0.094,
+  "2018": 0.075,
+  "2019": 0.331,
+  "2020": 0.225,
+  "2021": 0.119,
+  "2022": 0.319,
+  "2023": 0.394,
+  "2024": 0.575,
+  "2025": 0.312
+ },
+ "A_mesmo_teste": {
+  "n": 120,
+  "surtos": 22,
+  "resultados": {
+   "Classe majoritária": {
+    "acc": 0.817,
+    "f1": 0.0,
+    "recall": 0.0,
+    "prec": 0.0,
+    "auc": null
+   },
+   "Persistência": {
+    "acc": 0.708,
+    "f1": 0.507,
+    "recall": 0.818,
+    "prec": 0.367,
+    "auc": null
+   },
+   "Sazonal ingênuo": {
+    "acc": 0.675,
+    "f1": 0.48,
+    "recall": 0.818,
+    "prec": 0.34,
+    "auc": null
+   },
+   "Reg. Logística (RFV)": {
+    "acc": 0.825,
+    "f1": 0.604,
+    "recall": 0.727,
+    "prec": 0.516,
+    "auc": 0.846
+   },
+   "Árvore prof.3 (RFV)": {
+    "acc": 0.892,
+    "f1": 0.711,
+    "recall": 0.727,
+    "prec": 0.696,
+    "auc": 0.789
+   },
+   "Random Forest (RFV)": {
+    "acc": 0.892,
+    "f1": 0.711,
+    "recall": 0.727,
+    "prec": 0.696,
+    "auc": 0.843
+   },
+   "Gradient Boosting (RFV)": {
+    "acc": 0.883,
+    "f1": 0.696,
+    "recall": 0.727,
+    "prec": 0.667,
+    "auc": 0.813
+   },
+   "MLP (RFV)": {
+    "acc": 0.833,
+    "f1": 0.615,
+    "recall": 0.727,
+    "prec": 0.533,
+    "auc": 0.855
+   },
+   "Reg. Logística (RFV+est)": {
+    "acc": 0.883,
+    "f1": 0.682,
+    "recall": 0.682,
+    "prec": 0.682,
+    "auc": 0.838
+   },
+   "Árvore prof.3 (RFV+est)": {
+    "acc": 0.9,
+    "f1": 0.727,
+    "recall": 0.727,
+    "prec": 0.727,
+    "auc": 0.802
+   },
+   "Random Forest (RFV+est)": {
+    "acc": 0.9,
+    "f1": 0.727,
+    "recall": 0.727,
+    "prec": 0.727,
+    "auc": 0.854
+   },
+   "Gradient Boosting (RFV+est)": {
+    "acc": 0.892,
+    "f1": 0.698,
+    "recall": 0.682,
+    "prec": 0.714,
+    "auc": 0.824
+   },
+   "MLP (RFV+est)": {
+    "acc": 0.892,
+    "f1": 0.698,
+    "recall": 0.682,
+    "prec": 0.714,
+    "auc": 0.829
+   },
+   "Reg. Logística (RFV+est+clima)": {
+    "acc": 0.892,
+    "f1": 0.698,
+    "recall": 0.682,
+    "prec": 0.714,
+    "auc": 0.827
+   },
+   "Árvore prof.3 (RFV+est+clima)": {
+    "acc": 0.9,
+    "f1": 0.727,
+    "recall": 0.727,
+    "prec": 0.727,
+    "auc": 0.802
+   },
+   "Random Forest (RFV+est+clima)": {
+    "acc": 0.9,
+    "f1": 0.727,
+    "recall": 0.727,
+    "prec": 0.727,
+    "auc": 0.812
+   },
+   "Gradient Boosting (RFV+est+clima)": {
+    "acc": 0.9,
+    "f1": 0.727,
+    "recall": 0.727,
+    "prec": 0.727,
+    "auc": 0.811
+   },
+   "MLP (RFV+est+clima)": {
+    "acc": 0.892,
+    "f1": 0.711,
+    "recall": 0.727,
+    "prec": 0.696,
+    "auc": 0.816
+   }
+  },
+  "boot_auc": {
+   "MLP (RFV) − Reg. Logística (RFV+est)": {
+    "dif": 0.017,
+    "ic95": [
+     -0.025,
+     0.062
+    ]
+   },
+   "MLP (RFV) − MLP (RFV+est)": {
+    "dif": 0.026,
+    "ic95": [
+     -0.03,
+     0.089
+    ]
+   },
+   "Random Forest (RFV+est) − MLP (RFV)": {
+    "dif": -0.0,
+    "ic95": [
+     -0.051,
+     0.052
+    ]
+   },
+   "Random Forest (RFV+est) − Reg. Logística (RFV+est)": {
+    "dif": 0.016,
+    "ic95": [
+     -0.033,
+     0.061
+    ]
+   },
+   "Random Forest (RFV+est) − MLP (RFV+est)": {
+    "dif": 0.025,
+    "ic95": [
+     0.005,
+     0.051
+    ]
+   },
+   "Reg. Logística (RFV) − MLP (RFV)": {
+    "dif": -0.009,
+    "ic95": [
+     -0.032,
+     0.018
+    ]
+   },
+   "Reg. Logística (RFV) − Reg. Logística (RFV+est)": {
+    "dif": 0.008,
+    "ic95": [
+     -0.036,
+     0.06
+    ]
+   },
+   "Reg. Logística (RFV) − MLP (RFV+est)": {
+    "dif": 0.017,
+    "ic95": [
+     -0.047,
+     0.088
+    ]
+   },
+   "Random Forest (RFV) − MLP (RFV)": {
+    "dif": -0.012,
+    "ic95": [
+     -0.068,
+     0.04
+    ]
+   },
+   "Random Forest (RFV) − Reg. Logística (RFV+est)": {
+    "dif": 0.005,
+    "ic95": [
+     -0.084,
+     0.079
+    ]
+   },
+   "Random Forest (RFV) − MLP (RFV+est)": {
+    "dif": 0.013,
+    "ic95": [
+     -0.069,
+     0.08
+    ]
+   },
+   "Reg. Logística (RFV+est) − MLP (RFV)": {
+    "dif": -0.017,
+    "ic95": [
+     -0.062,
+     0.027
+    ]
+   },
+   "Reg. Logística (RFV+est) − MLP (RFV+est)": {
+    "dif": 0.009,
+    "ic95": [
+     -0.031,
+     0.059
+    ]
+   },
+   "MLP (RFV) − Reg. Logística (RFV)": {
+    "dif": 0.009,
+    "ic95": [
+     -0.017,
+     0.031
+    ]
+   },
+   "MLP (RFV+est) − Reg. Logística (RFV)": {
+    "dif": -0.017,
+    "ic95": [
+     -0.087,
+     0.045
+    ]
+   }
+  },
+  "boot_acc": {
+   "Random Forest (RFV+est) − majoritária": {
+    "dif": 0.083,
+    "ic95": [
+     0.008,
+     0.158
+    ]
+   },
+   "Árvore prof.3 (RFV+est+clima) − majoritária": {
+    "dif": 0.083,
+    "ic95": [
+     0.016,
+     0.158
+    ]
+   },
+   "Gradient Boosting (RFV+est+clima) − majoritária": {
+    "dif": 0.083,
+    "ic95": [
+     0.008,
+     0.158
+    ]
+   },
+   "Árvore prof.3 (RFV+est) − majoritária": {
+    "dif": 0.083,
+    "ic95": [
+     0.008,
+     0.15
+    ]
+   },
+   "Random Forest (RFV+est+clima) − majoritária": {
+    "dif": 0.083,
+    "ic95": [
+     0.017,
+     0.158
+    ]
+   }
+  },
+  "n_treino": 1360
+ },
+ "B_origem_movel": {
+  "n": 1120,
+  "surtos": 364,
+  "resultados": {
+   "Classe majoritária": {
+    "acc": 0.675,
+    "f1": 0.0,
+    "recall": 0.0,
+    "prec": 0.0,
+    "auc": null
+   },
+   "Persistência": {
+    "acc": 0.678,
+    "f1": 0.505,
+    "recall": 0.505,
+    "prec": 0.504,
+    "auc": null
+   },
+   "Sazonal ingênuo": {
+    "acc": 0.714,
+    "f1": 0.536,
+    "recall": 0.508,
+    "prec": 0.567,
+    "auc": null
+   },
+   "Reg. Logística (RFV)": {
+    "acc": 0.765,
+    "f1": 0.574,
+    "recall": 0.486,
+    "prec": 0.7,
+    "auc": 0.733
+   },
+   "Árvore prof.3 (RFV)": {
+    "acc": 0.771,
+    "f1": 0.588,
+    "recall": 0.503,
+    "prec": 0.709,
+    "auc": 0.752
+   },
+   "Random Forest (RFV)": {
+    "acc": 0.754,
+    "f1": 0.531,
+    "recall": 0.429,
+    "prec": 0.696,
+    "auc": 0.767
+   },
+   "Gradient Boosting (RFV)": {
+    "acc": 0.762,
+    "f1": 0.554,
+    "recall": 0.456,
+    "prec": 0.706,
+    "auc": 0.767
+   },
+   "MLP (RFV)": {
+    "acc": 0.771,
+    "f1": 0.582,
+    "recall": 0.489,
+    "prec": 0.718,
+    "auc": 0.751
+   },
+   "Reg. Logística (RFV+est)": {
+    "acc": 0.788,
+    "f1": 0.576,
+    "recall": 0.442,
+    "prec": 0.826,
+    "auc": 0.846
+   },
+   "Árvore prof.3 (RFV+est)": {
+    "acc": 0.773,
+    "f1": 0.581,
+    "recall": 0.484,
+    "prec": 0.727,
+    "auc": 0.79
+   },
+   "Random Forest (RFV+est)": {
+    "acc": 0.778,
+    "f1": 0.568,
+    "recall": 0.451,
+    "prec": 0.77,
+    "auc": 0.839
+   },
+   "Gradient Boosting (RFV+est)": {
+    "acc": 0.786,
+    "f1": 0.588,
+    "recall": 0.47,
+    "prec": 0.784,
+    "auc": 0.84
+   },
+   "MLP (RFV+est)": {
+    "acc": 0.79,
+    "f1": 0.586,
+    "recall": 0.456,
+    "prec": 0.818,
+    "auc": 0.86
+   },
+   "Reg. Logística (RFV+est+clima)": {
+    "acc": 0.786,
+    "f1": 0.573,
+    "recall": 0.442,
+    "prec": 0.813,
+    "auc": 0.847
+   },
+   "Árvore prof.3 (RFV+est+clima)": {
+    "acc": 0.768,
+    "f1": 0.555,
+    "recall": 0.445,
+    "prec": 0.736,
+    "auc": 0.756
+   },
+   "Random Forest (RFV+est+clima)": {
+    "acc": 0.77,
+    "f1": 0.558,
+    "recall": 0.448,
+    "prec": 0.741,
+    "auc": 0.82
+   },
+   "Gradient Boosting (RFV+est+clima)": {
+    "acc": 0.785,
+    "f1": 0.585,
+    "recall": 0.467,
+    "prec": 0.783,
+    "auc": 0.829
+   },
+   "MLP (RFV+est+clima)": {
+    "acc": 0.787,
+    "f1": 0.586,
+    "recall": 0.464,
+    "prec": 0.793,
+    "auc": 0.857
+   }
+  },
+  "boot_auc": {
+   "MLP (RFV+est) − MLP (RFV)": {
+    "dif": 0.109,
+    "ic95": [
+     0.089,
+     0.13
+    ]
+   },
+   "MLP (RFV+est) − Reg. Logística (RFV+est)": {
+    "dif": 0.014,
+    "ic95": [
+     0.005,
+     0.023
+    ]
+   },
+   "MLP (RFV+est+clima) − MLP (RFV)": {
+    "dif": 0.107,
+    "ic95": [
+     0.084,
+     0.129
+    ]
+   },
+   "MLP (RFV+est+clima) − Reg. Logística (RFV+est)": {
+    "dif": 0.012,
+    "ic95": [
+     0.002,
+     0.021
+    ]
+   },
+   "MLP (RFV+est+clima) − MLP (RFV+est)": {
+    "dif": -0.002,
+    "ic95": [
+     -0.015,
+     0.01
+    ]
+   },
+   "Reg. Logística (RFV+est+clima) − MLP (RFV)": {
+    "dif": 0.096,
+    "ic95": [
+     0.077,
+     0.115
+    ]
+   },
+   "Reg. Logística (RFV+est+clima) − Reg. Logística (RFV+est)": {
+    "dif": 0.001,
+    "ic95": [
+     -0.001,
+     0.004
+    ]
+   },
+   "Reg. Logística (RFV+est+clima) − MLP (RFV+est)": {
+    "dif": -0.013,
+    "ic95": [
+     -0.021,
+     -0.005
+    ]
+   },
+   "Reg. Logística (RFV+est) − MLP (RFV)": {
+    "dif": 0.095,
+    "ic95": [
+     0.075,
+     0.114
+    ]
+   },
+   "Reg. Logística (RFV+est) − MLP (RFV+est)": {
+    "dif": -0.014,
+    "ic95": [
+     -0.023,
+     -0.005
+    ]
+   },
+   "Gradient Boosting (RFV+est) − MLP (RFV)": {
+    "dif": 0.089,
+    "ic95": [
+     0.068,
+     0.112
+    ]
+   },
+   "Gradient Boosting (RFV+est) − Reg. Logística (RFV+est)": {
+    "dif": -0.005,
+    "ic95": [
+     -0.02,
+     0.011
+    ]
+   },
+   "Gradient Boosting (RFV+est) − MLP (RFV+est)": {
+    "dif": -0.019,
+    "ic95": [
+     -0.031,
+     -0.007
+    ]
+   },
+   "MLP (RFV) − Reg. Logística (RFV)": {
+    "dif": 0.018,
+    "ic95": [
+     0.01,
+     0.028
+    ]
+   },
+   "MLP (RFV+est) − Reg. Logística (RFV)": {
+    "dif": 0.127,
+    "ic95": [
+     0.107,
+     0.15
+    ]
+   }
+  },
+  "boot_acc": {
+   "MLP (RFV+est) − majoritária": {
+    "dif": 0.115,
+    "ic95": [
+     0.087,
+     0.146
+    ]
+   },
+   "Reg. Logística (RFV+est) − majoritária": {
+    "dif": 0.113,
+    "ic95": [
+     0.084,
+     0.143
+    ]
+   },
+   "MLP (RFV+est+clima) − majoritária": {
+    "dif": 0.112,
+    "ic95": [
+     0.079,
+     0.143
+    ]
+   },
+   "Reg. Logística (RFV+est+clima) − majoritária": {
+    "dif": 0.111,
+    "ic95": [
+     0.081,
+     0.14
+    ]
+   },
+   "Gradient Boosting (RFV+est) − majoritária": {
+    "dif": 0.111,
+    "ic95": [
+     0.083,
+     0.139
+    ]
+   }
+  }
+ },
+ "B_por_ano": {
+  "2019": {
+   "n": 160,
+   "surtos": 53,
+   "auc": {
+    "Classe majoritária": null,
+    "Persistência": null,
+    "Sazonal ingênuo": null,
+    "Reg. Logística (RFV)": 0.749,
+    "Árvore prof.3 (RFV)": 0.691,
+    "Random Forest (RFV)": 0.75,
+    "Gradient Boosting (RFV)": 0.781,
+    "MLP (RFV)": 0.734,
+    "Reg. Logística (RFV+est)": 0.844,
+    "Árvore prof.3 (RFV+est)": 0.736,
+    "Random Forest (RFV+est)": 0.802,
+    "Gradient Boosting (RFV+est)": 0.818,
+    "MLP (RFV+est)": 0.82,
+    "Reg. Logística (RFV+est+clima)": 0.833,
+    "Árvore prof.3 (RFV+est+clima)": 0.662,
+    "Random Forest (RFV+est+clima)": 0.762,
+    "Gradient Boosting (RFV+est+clima)": 0.798,
+    "MLP (RFV+est+clima)": 0.835
+   },
+   "acc": {
+    "Classe majoritária": 0.669,
+    "Persistência": 0.65,
+    "Sazonal ingênuo": 0.694,
+    "Reg. Logística (RFV)": 0.725,
+    "Árvore prof.3 (RFV)": 0.781,
+    "Random Forest (RFV)": 0.731,
+    "Gradient Boosting (RFV)": 0.756,
+    "MLP (RFV)": 0.738,
+    "Reg. Logística (RFV+est)": 0.762,
+    "Árvore prof.3 (RFV+est)": 0.775,
+    "Random Forest (RFV+est)": 0.744,
+    "Gradient Boosting (RFV+est)": 0.738,
+    "MLP (RFV+est)": 0.756,
+    "Reg. Logística (RFV+est+clima)": 0.762,
+    "Árvore prof.3 (RFV+est+clima)": 0.775,
+    "Random Forest (RFV+est+clima)": 0.744,
+    "Gradient Boosting (RFV+est+clima)": 0.725,
+    "MLP (RFV+est+clima)": 0.756
+   }
+  },
+  "2020": {
+   "n": 160,
+   "surtos": 36,
+   "auc": {
+    "Classe majoritária": null,
+    "Persistência": null,
+    "Sazonal ingênuo": null,
+    "Reg. Logística (RFV)": 0.679,
+    "Árvore prof.3 (RFV)": 0.623,
+    "Random Forest (RFV)": 0.699,
+    "Gradient Boosting (RFV)": 0.713,
+    "MLP (RFV)": 0.663,
+    "Reg. Logística (RFV+est)": 0.817,
+    "Árvore prof.3 (RFV+est)": 0.645,
+    "Random Forest (RFV+est)": 0.749,
+    "Gradient Boosting (RFV+est)": 0.744,
+    "MLP (RFV+est)": 0.817,
+    "Reg. Logística (RFV+est+clima)": 0.818,
+    "Árvore prof.3 (RFV+est+clima)": 0.665,
+    "Random Forest (RFV+est+clima)": 0.689,
+    "Gradient Boosting (RFV+est+clima)": 0.752,
+    "MLP (RFV+est+clima)": 0.826
+   },
+   "acc": {
+    "Classe majoritária": 0.775,
+    "Persistência": 0.719,
+    "Sazonal ingênuo": 0.731,
+    "Reg. Logística (RFV)": 0.769,
+    "Árvore prof.3 (RFV)": 0.769,
+    "Random Forest (RFV)": 0.775,
+    "Gradient Boosting (RFV)": 0.787,
+    "MLP (RFV)": 0.787,
+    "Reg. Logística (RFV+est)": 0.794,
+    "Árvore prof.3 (RFV+est)": 0.769,
+    "Random Forest (RFV+est)": 0.787,
+    "Gradient Boosting (RFV+est)": 0.8,
+    "MLP (RFV+est)": 0.794,
+    "Reg. Logística (RFV+est+clima)": 0.794,
+    "Árvore prof.3 (RFV+est+clima)": 0.787,
+    "Random Forest (RFV+est+clima)": 0.794,
+    "Gradient Boosting (RFV+est+clima)": 0.806,
+    "MLP (RFV+est+clima)": 0.806
+   }
+  },
+  "2021": {
+   "n": 160,
+   "surtos": 19,
+   "auc": {
+    "Classe majoritária": null,
+    "Persistência": null,
+    "Sazonal ingênuo": null,
+    "Reg. Logística (RFV)": 0.752,
+    "Árvore prof.3 (RFV)": 0.711,
+    "Random Forest (RFV)": 0.724,
+    "Gradient Boosting (RFV)": 0.739,
+    "MLP (RFV)": 0.589,
+    "Reg. Logística (RFV+est)": 0.764,
+    "Árvore prof.3 (RFV+est)": 0.708,
+    "Random Forest (RFV+est)": 0.831,
+    "Gradient Boosting (RFV+est)": 0.814,
+    "MLP (RFV+est)": 0.779,
+    "Reg. Logística (RFV+est+clima)": 0.8,
+    "Árvore prof.3 (RFV+est+clima)": 0.668,
+    "Random Forest (RFV+est+clima)": 0.767,
+    "Gradient Boosting (RFV+est+clima)": 0.792,
+    "MLP (RFV+est+clima)": 0.819
+   },
+   "acc": {
+    "Classe majoritária": 0.881,
+    "Persistência": 0.831,
+    "Sazonal ingênuo": 0.781,
+    "Reg. Logística (RFV)": 0.869,
+    "Árvore prof.3 (RFV)": 0.869,
+    "Random Forest (RFV)": 0.844,
+    "Gradient Boosting (RFV)": 0.863,
+    "MLP (RFV)": 0.875,
+    "Reg. Logística (RFV+est)": 0.894,
+    "Árvore prof.3 (RFV+est)": 0.869,
+    "Random Forest (RFV+est)": 0.869,
+    "Gradient Boosting (RFV+est)": 0.881,
+    "MLP (RFV+est)": 0.887,
+    "Reg. Logística (RFV+est+clima)": 0.875,
+    "Árvore prof.3 (RFV+est+clima)": 0.85,
+    "Random Forest (RFV+est+clima)": 0.863,
+    "Gradient Boosting (RFV+est+clima)": 0.881,
+    "MLP (RFV+est+clima)": 0.881
+   }
+  },
+  "2022": {
+   "n": 160,
+   "surtos": 51,
+   "auc": {
+    "Classe majoritária": null,
+    "Persistência": null,
+    "Sazonal ingênuo": null,
+    "Reg. Logística (RFV)": 0.807,
+    "Árvore prof.3 (RFV)": 0.821,
+    "Random Forest (RFV)": 0.847,
+    "Gradient Boosting (RFV)": 0.832,
+    "MLP (RFV)": 0.827,
+    "Reg. Logística (RFV+est)": 0.924,
+    "Árvore prof.3 (RFV+est)": 0.863,
+    "Random Forest (RFV+est)": 0.926,
+    "Gradient Boosting (RFV+est)": 0.906,
+    "MLP (RFV+est)": 0.922,
+    "Reg. Logística (RFV+est+clima)": 0.914,
+    "Árvore prof.3 (RFV+est+clima)": 0.744,
+    "Random Forest (RFV+est+clima)": 0.916,
+    "Gradient Boosting (RFV+est+clima)": 0.905,
+    "MLP (RFV+est+clima)": 0.906
+   },
+   "acc": {
+    "Classe majoritária": 0.681,
+    "Persistência": 0.681,
+    "Sazonal ingênuo": 0.7,
+    "Reg. Logística (RFV)": 0.831,
+    "Árvore prof.3 (RFV)": 0.825,
+    "Random Forest (RFV)": 0.812,
+    "Gradient Boosting (RFV)": 0.812,
+    "MLP (RFV)": 0.831,
+    "Reg. Logística (RFV+est)": 0.844,
+    "Árvore prof.3 (RFV+est)": 0.819,
+    "Random Forest (RFV+est)": 0.856,
+    "Gradient Boosting (RFV+est)": 0.85,
+    "MLP (RFV+est)": 0.856,
+    "Reg. Logística (RFV+est+clima)": 0.844,
+    "Árvore prof.3 (RFV+est+clima)": 0.812,
+    "Random Forest (RFV+est+clima)": 0.819,
+    "Gradient Boosting (RFV+est+clima)": 0.85,
+    "MLP (RFV+est+clima)": 0.844
+   }
+  },
+  "2023": {
+   "n": 160,
+   "surtos": 63,
+   "auc": {
+    "Classe majoritária": null,
+    "Persistência": null,
+    "Sazonal ingênuo": null,
+    "Reg. Logística (RFV)": 0.65,
+    "Árvore prof.3 (RFV)": 0.655,
+    "Random Forest (RFV)": 0.684,
+    "Gradient Boosting (RFV)": 0.693,
+    "MLP (RFV)": 0.634,
+    "Reg. Logística (RFV+est)": 0.812,
+    "Árvore prof.3 (RFV+est)": 0.693,
+    "Random Forest (RFV+est)": 0.786,
+    "Gradient Boosting (RFV+est)": 0.819,
+    "MLP (RFV+est)": 0.802,
+    "Reg. Logística (RFV+est+clima)": 0.801,
+    "Árvore prof.3 (RFV+est+clima)": 0.635,
+    "Random Forest (RFV+est+clima)": 0.772,
+    "Gradient Boosting (RFV+est+clima)": 0.809,
+    "MLP (RFV+est+clima)": 0.827
+   },
+   "acc": {
+    "Classe majoritária": 0.606,
+    "Persistência": 0.613,
+    "Sazonal ingênuo": 0.725,
+    "Reg. Logística (RFV)": 0.7,
+    "Árvore prof.3 (RFV)": 0.675,
+    "Random Forest (RFV)": 0.675,
+    "Gradient Boosting (RFV)": 0.669,
+    "MLP (RFV)": 0.675,
+    "Reg. Logística (RFV+est)": 0.713,
+    "Árvore prof.3 (RFV+est)": 0.675,
+    "Random Forest (RFV+est)": 0.694,
+    "Gradient Boosting (RFV+est)": 0.694,
+    "MLP (RFV+est)": 0.713,
+    "Reg. Logística (RFV+est+clima)": 0.706,
+    "Árvore prof.3 (RFV+est+clima)": 0.688,
+    "Random Forest (RFV+est+clima)": 0.688,
+    "Gradient Boosting (RFV+est+clima)": 0.688,
+    "MLP (RFV+est+clima)": 0.7
+   }
+  },
+  "2024": {
+   "n": 160,
+   "surtos": 92,
+   "auc": {
+    "Classe majoritária": null,
+    "Persistência": null,
+    "Sazonal ingênuo": null,
+    "Reg. Logística (RFV)": 0.634,
+    "Árvore prof.3 (RFV)": 0.761,
+    "Random Forest (RFV)": 0.727,
+    "Gradient Boosting (RFV)": 0.763,
+    "MLP (RFV)": 0.728,
+    "Reg. Logística (RFV+est)": 0.841,
+    "Árvore prof.3 (RFV+est)": 0.797,
+    "Random Forest (RFV+est)": 0.874,
+    "Gradient Boosting (RFV+est)": 0.862,
+    "MLP (RFV+est)": 0.886,
+    "Reg. Logística (RFV+est+clima)": 0.839,
+    "Árvore prof.3 (RFV+est+clima)": 0.769,
+    "Random Forest (RFV+est+clima)": 0.86,
+    "Gradient Boosting (RFV+est+clima)": 0.881,
+    "MLP (RFV+est+clima)": 0.848
+   },
+   "acc": {
+    "Classe majoritária": 0.425,
+    "Persistência": 0.569,
+    "Sazonal ingênuo": 0.681,
+    "Reg. Logística (RFV)": 0.7,
+    "Árvore prof.3 (RFV)": 0.688,
+    "Random Forest (RFV)": 0.656,
+    "Gradient Boosting (RFV)": 0.669,
+    "MLP (RFV)": 0.713,
+    "Reg. Logística (RFV+est)": 0.675,
+    "Árvore prof.3 (RFV+est)": 0.7,
+    "Random Forest (RFV+est)": 0.669,
+    "Gradient Boosting (RFV+est)": 0.681,
+    "MLP (RFV+est)": 0.681,
+    "Reg. Logística (RFV+est+clima)": 0.675,
+    "Árvore prof.3 (RFV+est+clima)": 0.669,
+    "Random Forest (RFV+est+clima)": 0.662,
+    "Gradient Boosting (RFV+est+clima)": 0.675,
+    "MLP (RFV+est+clima)": 0.675
+   }
+  },
+  "2025": {
+   "n": 160,
+   "surtos": 50,
+   "auc": {
+    "Classe majoritária": null,
+    "Persistência": null,
+    "Sazonal ingênuo": null,
+    "Reg. Logística (RFV)": 0.739,
+    "Árvore prof.3 (RFV)": 0.739,
+    "Random Forest (RFV)": 0.762,
+    "Gradient Boosting (RFV)": 0.737,
+    "MLP (RFV)": 0.763,
+    "Reg. Logística (RFV+est)": 0.862,
+    "Árvore prof.3 (RFV+est)": 0.827,
+    "Random Forest (RFV+est)": 0.869,
+    "Gradient Boosting (RFV+est)": 0.891,
+    "MLP (RFV+est)": 0.883,
+    "Reg. Logística (RFV+est+clima)": 0.853,
+    "Árvore prof.3 (RFV+est+clima)": 0.83,
+    "Random Forest (RFV+est+clima)": 0.861,
+    "Gradient Boosting (RFV+est+clima)": 0.883,
+    "MLP (RFV+est+clima)": 0.88
+   },
+   "acc": {
+    "Classe majoritária": 0.688,
+    "Persistência": 0.681,
+    "Sazonal ingênuo": 0.688,
+    "Reg. Logística (RFV)": 0.762,
+    "Árvore prof.3 (RFV)": 0.794,
+    "Random Forest (RFV)": 0.781,
+    "Gradient Boosting (RFV)": 0.775,
+    "MLP (RFV)": 0.781,
+    "Reg. Logística (RFV+est)": 0.838,
+    "Árvore prof.3 (RFV+est)": 0.806,
+    "Random Forest (RFV+est)": 0.825,
+    "Gradient Boosting (RFV+est)": 0.856,
+    "MLP (RFV+est)": 0.844,
+    "Reg. Logística (RFV+est+clima)": 0.844,
+    "Árvore prof.3 (RFV+est+clima)": 0.794,
+    "Random Forest (RFV+est+clima)": 0.819,
+    "Gradient Boosting (RFV+est+clima)": 0.869,
+    "MLP (RFV+est+clima)": 0.844
+   }
+  }
+ }
+}

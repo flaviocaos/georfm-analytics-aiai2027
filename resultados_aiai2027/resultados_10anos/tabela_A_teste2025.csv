@@ -1,0 +1,19 @@
+,acc,f1,recall,prec,auc
+MLP (RFV),0.833,0.615,0.727,0.533,0.855
+Random Forest (RFV+est),0.9,0.727,0.727,0.727,0.854
+Reg. Logística (RFV),0.825,0.604,0.727,0.516,0.846
+Random Forest (RFV),0.892,0.711,0.727,0.696,0.843
+Reg. Logística (RFV+est),0.883,0.682,0.682,0.682,0.838
+MLP (RFV+est),0.892,0.698,0.682,0.714,0.829
+Reg. Logística (RFV+est+clima),0.892,0.698,0.682,0.714,0.827
+Gradient Boosting (RFV+est),0.892,0.698,0.682,0.714,0.824
+MLP (RFV+est+clima),0.892,0.711,0.727,0.696,0.816
+Gradient Boosting (RFV),0.883,0.696,0.727,0.667,0.813
+Random Forest (RFV+est+clima),0.9,0.727,0.727,0.727,0.812
+Gradient Boosting (RFV+est+clima),0.9,0.727,0.727,0.727,0.811
+Árvore prof.3 (RFV+est),0.9,0.727,0.727,0.727,0.802
+Árvore prof.3 (RFV+est+clima),0.9,0.727,0.727,0.727,0.802
+Árvore prof.3 (RFV),0.892,0.711,0.727,0.696,0.789
+Classe majoritária,0.817,0.0,0.0,0.0,
+Persistência,0.708,0.507,0.818,0.367,
+Sazonal ingênuo,0.675,0.48,0.818,0.34,
